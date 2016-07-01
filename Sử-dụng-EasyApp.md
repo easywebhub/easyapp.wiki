@@ -5,10 +5,11 @@ Nên chạy với chế độ debug (DEBUB.cmd) để dễ dàng refresh (Ctrl +
 #### 1. Login
  - Chỉ cần click vào ```Sign in for EasyWeb``` mà không cần account
     (điều chỉnh sẽ bổ sung sau)
+ 
 #### 2. Chọn 1 website
  - Tạo mới site, sau khi xong cần refresh app, chạy lại để thấy site mới tạo (sẽ FIX)
  - copy source vào thư mục ```/sites/``` refresh để hiển thị
-
+ - ![](https://raw.githubusercontent.com/easywebhub/easyapp/master/documents/ewa-login-page.png)
 #### 3. Điều chỉnh nội dung
  - xem hình đính kèm
 
@@ -18,3 +19,6 @@ Nên chạy với chế độ debug (DEBUB.cmd) để dễ dàng refresh (Ctrl +
  - Chạy Install, wath bằng tay,
  - Chạy Sync để lưu code trên github
  - Chạy Deploy để public code lên github.io
+
+#### 5. do github.io/repo-name nên cần điều chỉnh trong global.json cho phù hợp
+  
