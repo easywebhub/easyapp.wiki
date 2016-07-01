@@ -12,6 +12,7 @@ Nên chạy với chế độ debug (DEBUB.cmd) để dễ dàng refresh (Ctrl +
 #### 3. Điều chỉnh nội dung
  - xem hình đính kèm
  ![](https://raw.githubusercontent.com/easywebhub/easyapp/master/documents/ewa-editor.png)
+
 #### 4. public lên github
  1. tạo 1 repo mới hoàn toàn trên github
  - init account trên easyApp
