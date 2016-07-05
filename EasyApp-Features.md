@@ -1,5 +1,3 @@
-#### List basic features of Version 1
-
 ### I. Authentication
 #### v1
  + Show welcome window 
@@ -10,19 +8,19 @@
 #### II. Website Management
 ##### v1
  1. Create a new website from 1 sample 
- + Show list local websites (v1)
- + Load an existing website or after created (v1)
+ + Show list local websites 
+ + Load an existing website or after created 
 
 ##### v2
- + Create a new website from many samples (v2)
- + Show list website belongs signed accout (v2)
+ + Create a new website from many samples 
+ + Show list website belongs signed accout 
 
 #### III. Content Editor
 ##### v1
- 1. Add or View Content with Form and RAW format (v1)
- + Basic form with few types (text, datetime, boolean) (v1)
- + Add or view Layout with Layout Format (v1)
- + Delete Content / Layout (v1)
+ 1. Add or View Content with Form and RAW format 
+ + Basic form with few types (text, datetime, boolean) 
+ + Add or view Layout with Layout Format 
+ + Delete Content / Layout 
 
 ##### v2
  1. auto increase Height
@@ -39,7 +37,7 @@
  + Layout for Preview Mode
 
 ##### v2
- + Click to Install (or reused EasyApp ```/node_modules```)
+ 1. Click to Install (or reused EasyApp ```/node_modules```)
  + run ```Watch``` or ```build``` locally
  + Click to PreView on PC, Tablet, Smartphone 
 
