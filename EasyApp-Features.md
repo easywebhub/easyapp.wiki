@@ -16,7 +16,8 @@
  + Add or view Layout with Layout Format (v1)
  + Delete Content / Layout (v1)
  + Add More types: media, text area (markdown) and Save changes (v2)
- + Edit DisplaceTitle  (v2) 
+ + Edit ```displayName```  (v2) in Config
+
 ### IV. Preview Mode
  
 ### V. Synchronization and Publication
