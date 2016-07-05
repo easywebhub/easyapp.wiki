@@ -3,8 +3,8 @@
 ### I. Authentication
  + Show welcome window
 
-### II. Projects Management
- 1 Create new website from 1 sample
+### II. Website Management
+ 1. Create new website from 1 sample
  + Load an existing website or after created 
 
 ### III. Content Editor
@@ -15,6 +15,6 @@
 ### IV. Preview Mode
  
 ### V. Synchronization and Publication
- 1 Init github account with blank repository
+ 1. Init github account with blank repository
  + Synchronize changes on Cloud (github server)
  + Public changes on gh-pages of GitHub
