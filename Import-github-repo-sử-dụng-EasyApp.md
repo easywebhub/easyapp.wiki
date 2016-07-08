@@ -1,7 +1,6 @@
 ## Sử dụng EasyApp cùng thay đổi source và deploy trên github.com
 
-### **Với source code đã import rồi, cần Sync trong EasyApp trước khi Deploy. Với 
-một máy mới cần thực hiện như bên dưới**
+### **Với source code đã import rồi, cần Sync trong EasyApp trước khi Deploy. Với một máy mới cần thực hiện như bên dưới**
 
 #### Bước 1: Import vào EasyApp
  - Mở EasyApp
