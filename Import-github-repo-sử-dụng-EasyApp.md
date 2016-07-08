@@ -1,5 +1,7 @@
-## Import thử với repo có sẵn của MediHub https://github.com/easywebhub/medihub
-Lưu ý: là chỉ thực hiện tuần tự mà thôi.
+## Sử dụng EasyApp cùng thay đổi source và deploy trên github.com
+
+### **Với source code đã import rồi, cần Sync trong EasyApp trước khi Deploy. Với 
+một máy mới cần thực hiện như bên dưới**
 
 #### Bước 1: Import vào EasyApp
  - Mở EasyApp
@@ -21,6 +23,7 @@ Lưu ý: là chỉ thực hiện tuần tự mà thôi.
  - Sync
  - Deploy
 
+#### 
 #### Bước 5: Nếu thực hiện Edit trên 2 máy, sau khi đã thực hiện bước 1 tới 3, lần tới muốn thực hiện tiếp, thì phải thực hiện ```Pull``` repo này trước khi bắt đầu bước 4.
 
 ### Nếu muốn deploy lên repo mới của riêng mình, thì thử như sau
