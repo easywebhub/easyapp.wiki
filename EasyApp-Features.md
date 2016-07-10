@@ -12,6 +12,7 @@
  + Load an existing website or after created 
 
 ##### v2
+ + Create sample source without Styles precompiler such as SASS, LESS, ...
  + Create a new website from many samples 
  + Show list website belongs signed accout 
 
