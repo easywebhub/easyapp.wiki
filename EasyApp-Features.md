@@ -18,18 +18,17 @@
 #### III. Content Editor
 ##### v1
  1. Add or View Content with Form and RAW format 
- + Basic form with few types (text, datetime, boolean) 
- + Add or view Layout with Layout Format 
+ + Basic form with few types (text, datetime, boolean, media) 
+ + Add or view Layout (and Partial) with Layout Format 
  + Delete Content / Layout 
+ + Add or View Style files:  CSS, JS (no need to show SASS, LESS
 
 ##### v2
- 1. auto increase Height
- + Add or View Style files:  CSS, JS
- + View list Layouts and Partials In filter
+ 1. auto increase Height to reduce height of Content Form
  + List Partials of selected Layout
  + Add new Partial
  + Create a Partial from group ```html``` code, Inline Menu of Layout form
- + Add More types: media, text area (markdown) and Save to Config
+ + Add full types in Setting and display on Content, reference solutions from Contentful
  + Edit ```displayName``` in Config 
 
 ##### IV. Preview Mode
