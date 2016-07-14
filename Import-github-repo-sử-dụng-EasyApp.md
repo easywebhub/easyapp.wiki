@@ -3,7 +3,7 @@
 ### **Với source code đã import rồi, cần Sync trong EasyApp trước khi Deploy. Với một máy mới cần thực hiện như bên dưới**
 
 #### Bước 1: Import vào EasyApp 
-![import-github](easyapp/documents/ewa-import-github.png)
+![import-github](https://raw.githubusercontent.com/easywebhub/easyapp/master/documents/ewa-import-github.png)
  - Mở EasyApp
  - Import github site với repo bên trên và account có quyền write 
 
