@@ -2,10 +2,12 @@
 
 ### **Với source code đã import rồi, cần Sync trong EasyApp trước khi Deploy. Với một máy mới cần thực hiện như bên dưới**
 
-#### Bước 1: Import vào EasyApp
+#### Bước 1: Import vào EasyApp 
+![import-github](easyapp/documents/ewa-import-github.png)
  - Mở EasyApp
  - Import github site với repo bên trên và account có quyền write 
 
+  
 
 #### Bước 2: Install và watch
  1. Bấm vào ```PreView```  (hiện tại chỉ chạy tốt với các repo update mới nhất (lưu ý 2 file  ```gulpfile.js và package.json```
