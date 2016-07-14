@@ -12,11 +12,13 @@
 #### Bước 2: Install và watch
  1. Bấm vào ```PreView```  (hiện tại chỉ chạy tốt với các repo update mới nhất (lưu ý 2 file  ```gulpfile.js và package.json```
  -  Bấm vào ```Watch``` để chạy kết quả, nếu OK thì ```Open On Browser```
+ -  ![wath-sucess](https://raw.githubusercontent.com/easywebhub/easyapp/master/documents/ewa-preview-watch.png)
 
 #### Bước 3: bắt đầu Edit website
  1. Edit
  - Sync
  - Deploy sau khi hoàn thành sẽ thấy github link preview ```https://xxx.github.io/yyy``` ngay trên Close
+ - ![deploy](https://raw.githubusercontent.com/easywebhub/easyapp/master/documents/ewa-deploy-to-github.png)
  - Check lại hiển thị trên github link, nhớ F5 để refresh
  
 #### 
