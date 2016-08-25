@@ -53,7 +53,7 @@ to access data of current category use **pagination** variable
 #### lookupCategory AllCategory 'tin-tuc.thoi-su.quoc-te'
 return category object
 
-	genBreadcrumb AllCategory 'tin-tuc.thoi-su.quoc-te'
+#### genBreadcrumb AllCategory 'tin-tuc.thoi-su.quoc-te'
 return array of category object
 
 #### lookupEx Object 'aa.bb.cc'
