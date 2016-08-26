@@ -53,9 +53,9 @@ to access data of current category use **pagination** variable
 ```
 /**
     lookupCategory
-    @param {object} - category tree object
-    @param {string} - category full path
-    @param {string} - [property path like in lookupEx]
+    @param {object} [AllCategory] - category tree object
+    @param {string} [categoryPath] - category full path
+    @param {string} [propertyPath] - string object path like in lookupEx
     @returns {object} - a category object
 */
 lookupCategory AllCategory 'tin-tuc.thoi-su.quoc-te' 'children'
