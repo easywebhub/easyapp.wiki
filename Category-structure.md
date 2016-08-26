@@ -19,6 +19,14 @@ A single category node contains
     "path": ":categoryPath/page/:num/index.html"
 }
 ```
+Access using {{#with}} syntax
+```
+{{#with (lookupCategory AllCategory 'path-of-category'}}
+   {{href}}
+   {{metadata.ten}}
+   {{children.[0]}}  // or {{children.0}}
+{{/with}}
+```
 ### A child category node is have structure as same as above
 # Pagination
 to access data of current category use **pagination** variable
