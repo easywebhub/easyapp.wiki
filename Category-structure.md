@@ -52,11 +52,11 @@ to access data of current category use **pagination** variable
 # helpers
 ```
 /**
-Lookup Category
-@param {object} - category tree object
-@param {string} - category full path
-@param {string} - [property path like in lookupEx]
-@returns {object} - a category object
+    lookupCategory
+    @param {object} - category tree object
+    @param {string} - category full path
+    @param {string} - [property path like in lookupEx]
+    @returns {object} - a category object
 */
 lookupCategory AllCategory 'tin-tuc.thoi-su.quoc-te' 'children'
 ```
