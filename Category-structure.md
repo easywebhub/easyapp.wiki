@@ -50,7 +50,17 @@ to access data of current category use **pagination** variable
 ```
 
 # helpers
-#### lookupCategory AllCategory 'tin-tuc.thoi-su.quoc-te'
+#### lookupCategory AllCategory 'tin-tuc.thoi-su.quoc-te' 'children'
+```
+/**
+a quite wonderful function
+@param {object} - category tree object
+@param {string} - category full path
+@param {string} - [property path like in lookupEx]
+@returns {object} - a category object
+*/
+lookupCategory
+```
 return category object
 
 #### genBreadcrumb AllCategory 'tin-tuc.thoi-su.quoc-te'
