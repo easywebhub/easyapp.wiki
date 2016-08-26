@@ -52,7 +52,7 @@ to access data of current category use **pagination** variable
 # helpers
 ```
 /**
-a quite wonderful function
+Lookup Category
 @param {object} - category tree object
 @param {string} - category full path
 @param {string} - [property path like in lookupEx]
