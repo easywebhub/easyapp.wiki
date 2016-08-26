@@ -21,7 +21,7 @@ A single category node contains
 ```
 Access using {{#with}} syntax
 ```
-{{#with (lookupCategory AllCategory 'path-of-category'}}
+{{#with (lookupCategory AllCategory 'path-of-category') }}
    {{href}}
    {{metadata.ten}}
    {{children.[0]}}  // or {{children.0}}
