@@ -41,7 +41,7 @@ to access data of current category use **pagination** variable
 		pagination: {
 			name: name,
 			category: category,
-			categoryDisplayName: pageOptions.displayName,
+			displayName: pageOptions.displayName,
 			categoryPath: categoryPath,
 			index: length,
 			num: length + 1,
