@@ -2,8 +2,15 @@
 
 #### Website Editors
  - [ ] Easy Form for  `md`, `json` files: unlimited nested forms based on json structure
- - [ ] Add fields on Config Form (hide RAW tab after completed)
+
+#### Define Content Model
+
+ - [ ] Define fields to Content Model on Config Form 
+   - [ ] Add basic field (text, datetime, media, ...)
+   - [ ] Add an Object field (empty object)
+   - [ ] Add a Array field and define default value of item
  - [ ] Add item (default value) of Array of Content Form
+ - [ ] Hide RAW tab of Content file 
 
 #### Generated Content
 > A generated `json` files helps search content based on filename, title, category, ...
