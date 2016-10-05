@@ -1,39 +1,42 @@
-## Business Model
-### For Cústomers
+## EasyWeb Business Model
+
+### For Customers
 
 #### Free:
-- website mẫu (paid website)
-- cms (sử dụng builder)
-- hosting (sử dụng github but public source)
-- ew cloud (sync source)
+- website templates (and paid template)
+- cms (using Easy Builder)
+- free hosting using `github pages` 
+- public source code (sync through EasyWeb cloud) 
 - custom domain (vs wordpress)
-- migrate to your git hosting (10$ setup fee)
-- fb comment
+- migrate to your git hosting, such as A2 hosting, dreamhost (10$ setup fee)
+- integrate Facebook comment
+- Community Support 
 
-#### Basic users 2$/mon
-- private source code
-- demo url
-- migrate to your git hosting
+#### Basic users 2$/month
+- private source code (on EasyWeb cloud)
+- Demo url to share preview with others
+- migrate to own git hosting, such as A2 hosting, Dreamhost
 - 1 owner and 3 content users
-- free email mảrketing with 1 template (set up 10$ fee)
+- integrate free email marketing providers, such as Spackpot (set up 10$ fee)
+- 10 Premium Tickets/ month
 
-#### Premium users 5$/m
-- custom email marketing providers with cústom templates
-- ew limited hosting (4$/m for unlimited)
-- webpage cms
-- migrate to your ftp hosting
-- custom ssl
+#### Premium users 5$/month
+- custom email marketing providers with custom templates
+- EasyWeb limited hosting (10$/month for unlimited resources)
+- webpage cms (replaced with Easy Builder)
+- migrate to own ftp hosting
+- custom https
 - unlimited content users
-- premium supports by tickets
+- Unlimited Premium Tickets
 
 #### Enterprise users
-- seft source hosting
-- integrated email marketing
-- web page cms
+- self-source hosting
+- integrated own email marketing
+- webpage cms
 - website builder with template
 
 ### Integrated services
 - comment (setup fee)
-- shopping cart
+- shopping cart (charge by account/month)
 - advanced email marketing with custom template
 - website builder from template
