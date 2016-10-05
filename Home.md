@@ -1,8 +1,39 @@
-Hướng dẫn sử dụng EasyWebHub
+## Business Model
+### For Cústomers
 
-Các bước để xây dựng Website sử dụng phương pháp EasyWeb
-![easywebhub](https://github.com/easywebhub/easyapp/blob/master/documents/EasyWebHub.png)
+#### Free:
+- website mẫu (paid website)
+- cms (sử dụng builder)
+- hosting (sử dụng github but public source)
+- ew cloud (sync source)
+- custom domain (vs wordpress)
+- migrate to your git hosting (10$ setup fee)
+- fb comment
 
-Trong giai đoạn đầu cần ưu tiên phát triên EasyApp và các tính năng cơ bản bên dưới
+#### Basic users 2$/mon
+- private source code
+- demo url
+- migrate to your git hosting
+- 1 owner and 3 content users
+- free email mảrketing with 1 template (set up 10$ fee)
 
-![easywebhub](https://github.com/easywebhub/easyapp/blob/master/documents/EasyWebHub_V1.png)
+#### Premium users 5$/m
+- custom email marketing providers with cústom templates
+- ew limited hosting (4$/m for unlimited)
+- webpage cms
+- migrate to your ftp hosting
+- custom ssl
+- unlimited content users
+- premium supports by tickets
+
+#### Enterprise users
+- seft source hosting
+- integrated email marketing
+- web page cms
+- website builder with template
+
+### Integrated services
+- comment (setup fee)
+- shopping cart
+- advanced email marketing with custom template
+- website builder from template
