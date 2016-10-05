@@ -10,7 +10,7 @@
 - custom domain (vs wordpress)
 - migrate to your git hosting, such as A2 hosting, dreamhost (10$ setup fee)
 - integrate Facebook comment
-- Community Support 
+- Community Support and 10 Premium Tickets
 
 #### Basic Websites: 2$/month
 - private source code (on EasyWeb cloud)
