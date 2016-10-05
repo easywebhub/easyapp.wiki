@@ -2,7 +2,7 @@
 
 ### For Customers
 
-#### Free:
+#### Free Websites:
 - website templates (and paid template)
 - cms (using Easy Builder)
 - free hosting using `github pages` 
@@ -12,7 +12,7 @@
 - integrate Facebook comment
 - Community Support 
 
-#### Basic users 2$/month
+#### Basic Websites: 2$/month
 - private source code (on EasyWeb cloud)
 - Demo url to share preview with others
 - migrate to own git hosting, such as A2 hosting, Dreamhost
@@ -20,7 +20,7 @@
 - integrate free email marketing providers, such as Spackpot (set up 10$ fee)
 - 10 Premium Tickets/ month
 
-#### Premium users 5$/month
+#### Premium Websites: 5$/month
 - custom email marketing providers with custom templates
 - EasyWeb limited hosting (10$/month for unlimited resources)
 - webpage cms (replaced with Easy Builder)
