@@ -40,7 +40,9 @@ khả năng đáp ứng nhiều request đồng thời của Web Servers.
 
 #### Chi phí vận hành
 + Tối ưu tối đa webserver vận hành: CPU của web servers được tối ưu < 10%
-+ Thân thiện với môi trường ở quy mô toàn thế giới: giúp giảm thiểu nhiệt lượng tỏa ra, đồng nghĩa với tối ưu chi phí vận hành hệ thống điều hòa ở datacenter. 
++ Thân thiện với môi trường ở quy mô toàn thế giới: 
+  + giúp giảm thiểu nhiệt lượng tỏa ra, đồng nghĩa với tối ưu chi phí vận hành hệ thống điều hòa ở datacenter. 
+  + năng lượng sử dụng cho các datacenters đang là vấn đề nhứt nhối toàn cầu. Bên cạnh các giải pháp cải tiến công nghệ, CPU mạnh hơn, tiết kiệm điện hơn, thì tối ưu hàng tỉ website trên thế giới, cách chúng hoạt động, tiêu thụ năng lượng cải thiện đáng kể tình hình. Và EasyWeb tự hào là giải pháp đi đầu cho sứ mệnh này.
 + Chi phí bảo trì, giám sát vận hành, bảo mật website
 
 ### Dynamic API services
