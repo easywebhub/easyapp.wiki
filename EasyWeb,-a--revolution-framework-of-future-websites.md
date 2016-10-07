@@ -1,4 +1,4 @@
-> Năng lượng sử dụng cho các datacenter đang là vấn đề nhứt nhối toàn cầu. Bên cạnh các giải pháp cải tiến công nghệ, CPU mạnh hơn, tiết kiệm điện hơn, thì với hàng tỉ website trên thế giới hiện nay, tối ưu cách chúng hoạt động, tiêu thụ năng lượng sẽ cải thiện đáng kể tình hình. Và EasyWeb tự hào là giải pháp đi đầu cho sứ mệnh này. [(*)](https://github.com/easywebhub/easyapp/wiki/EasyWeb,-a--revolution-framework-of-future-websites#references)
+> Năng lượng sử dụng cho các datacenter đang là vấn đề nhứt nhối toàn cầu. Bên cạnh các giải pháp cải tiến công nghệ, CPU mạnh hơn, tiết kiệm điện hơn, thì với hàng tỉ website trên thế giới hiện nay, tối ưu cách chúng hoạt động, tiêu thụ năng lượng sẽ cải thiện đáng kể tình hình. Và EasyWeb tự hào là giải pháp đi đầu cho sứ mệnh này. [(*)](https://github.com/easywebhub/easyapp/wiki/EasyWeb%2C-a--revolution-framework-of-future-websites/#energy-of-data-centers)
 
 EasyWeb based on three important trends:
  
@@ -72,6 +72,9 @@ Ngoài việc cung cấp thông tin, website còn có nhiều tính năng tươn
  + Thay thế các tính năng hoạt động chưa tốt bằng các services tối ưu hơn 
 
 ### References
+
+#### Energy of Data Centers
+ + http://www.internetlivestats.com/total-number-of-websites/
  + [Here’s How Much Energy All US Data Centers Consume](http://www.datacenterknowledge.com/archives/2016/06/27/heres-how-much-energy-all-us-data-centers-consume/)
  + [OUR WORK
 America's Data Centers Consuming and Wasting Growing Amounts of Energy](https://www.nrdc.org/resources/americas-data-centers-consuming-and-wasting-growing-amounts-energy)
