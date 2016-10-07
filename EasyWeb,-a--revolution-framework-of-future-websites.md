@@ -1,4 +1,4 @@
-> Năng lượng sử dụng cho các datacenter đang là vấn đề nhứt nhối toàn cầu. Bên cạnh các giải pháp cải tiến công nghệ, CPU mạnh hơn, tiết kiệm điện hơn, thì với hàng tỉ website trên thế giới hiện nay, tối ưu cách chúng hoạt động, tiêu thụ năng lượng sẽ cải thiện đáng kể tình hình. Và EasyWeb tự hào là giải pháp đi đầu cho sứ mệnh này. [(*)](https://github.com/easywebhub/easyapp/wiki/EasyWeb%2C-a--revolution-framework-of-future-websites/#energy-of-data-centers)
+> Năng lượng sử dụng cho các datacenter đang là vấn đề nhứt nhối toàn cầu. Bên cạnh các giải pháp cải tiến công nghệ, CPU mạnh hơn, tiết kiệm điện hơn, thì với hàng tỉ website trên thế giới hiện nay, tối ưu cách chúng hoạt động, tiêu thụ năng lượng sẽ cải thiện đáng kể tình hình. Và EasyWeb tự hào là giải pháp đi đầu cho sứ mệnh này. [(*)](https://github.com/easywebhub/easyapp/wiki/EasyWeb,-a--revolution-framework-of-future-websites#energy-of-data-centers)
 
 EasyWeb based on three important trends:
  
