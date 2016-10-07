@@ -18,12 +18,12 @@ EasyWeb based on three important trends:
 ### Content Model:
 > Nội dung (Content) là phần quan trọng nhất trong website, nhưng hiện tại đang lưu trữ trong các hệ thống database. Đây là phần ảnh hưởng nhất tới phát triển và vận hành sau này. 
 
-> Content Model, giải pháp lưu trữ nội dung không sử dụng hệ thống database, được EasyWeb áp dụng mang lại những lợi ích rất to lớn:
+> Content Model, lưu trữ nội dung không sử dụng hệ thống database, là giải pháp được EasyWeb đưa ra mang lại những lợi ích rất to lớn:
 
 ![](https://github.com/easywebhub/easyapp/blob/semantic-ui/documents/dynamic-websites.png?raw=true)
 ![](https://github.com/easywebhub/easyapp/blob/semantic-ui/documents/ew-static-generator.png?raw=true)
 
-#### Xây dựng nội dung riêng cho website: 
+#### Nội dung tùy biến theo từng website: 
   + nội dung được định nghĩa dễ dàng và lưu trữ ở dạng Content Model (theo cấu trúc json) trong từng file riêng biệt.
   + việc định nghĩa thực hiện dễ dàng, nhanh chóng bằng ứng dụng EasyBuilder. Và nhất là rất dễ thực hiện, không cần kiến thức, kĩ năng về Database. 
 
