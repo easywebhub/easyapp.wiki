@@ -16,7 +16,8 @@ EasyWeb based on three important trends:
 
 
 ### Content Model:
-> Nội dung (Content) là phần quan trọng nhất trong website, nhưng hiện tại đang lưu trữ trong các hệ thống database. Đây là phần ảnh hưởng nhất tới phát triển và vận hành sau này. 
+
+Nội dung (Content) là phần quan trọng nhất trong website, nhưng hiện tại đang lưu trữ trong các hệ thống database. Đây là phần ảnh hưởng nhất tới phát triển và vận hành sau này. 
 
 > Content Model, lưu trữ nội dung không sử dụng hệ thống database, là giải pháp được EasyWeb đưa ra mang lại những lợi ích rất to lớn:
 
@@ -32,7 +33,8 @@ EasyWeb based on three important trends:
   + Không cần tài nguyên cho hệ thống database.
 
 ### Static Generator 
-> Vận hành các back-end code như PHP, C#, Java là hoạt động tốn nhiều tài nguyên nhất của Web Servers.
+
+Vận hành các back-end code như PHP, C#, Java là hoạt động tốn nhiều tài nguyên nhất của Web Servers.
 Thời gian cho mỗi request, tốc độ kết nối với hệ thống database là yếu tố quan trọng nhất ảnh hưởng tới tốc độ xử lý,
 khả năng đáp ứng nhiều request đồng thời của Web Servers.
 
@@ -52,7 +54,8 @@ khả năng đáp ứng nhiều request đồng thời của Web Servers.
 + Chi phí bảo trì, giám sát vận hành, bảo mật website
 
 ### Dynamic API services
-> Ngoài việc cung cấp thông tin, website còn có nhiều tính năng tương tác với người xem, tùy theo mục đích hoạt động như trang blog, trang diễn đàn, trang bán hàng eCommerce, ... cũng như tùy biến theo yêu cầu cụ thể. Mỗi website có nhu cầu cần phát triển riêng, không một framework xây dựng website hiện tại như Wordpress, Drupal, Magento, Shopify, ... có thể đáp ứng.
+
+Ngoài việc cung cấp thông tin, website còn có nhiều tính năng tương tác với người xem, tùy theo mục đích hoạt động như trang blog, trang diễn đàn, trang bán hàng eCommerce, ... cũng như tùy biến theo yêu cầu cụ thể. Mỗi website có nhu cầu cần phát triển riêng, không một framework xây dựng website hiện tại như Wordpress, Drupal, Magento, Shopify, ... có thể đáp ứng.
 
 > EasyWeb áp dụng xu hướng micro services, chia nhỏ các yêu cầu để đáp ứng bởi từng services nhỏ, cho phép tích hợp các services sẵn có, hoặc các services riêng tùy theo từng websites. Với cách thức này, EasyWeb cho phép đáp ứng được như cầu hiện tại, cũng như khả năng mở rộng website trong tương lai
 
