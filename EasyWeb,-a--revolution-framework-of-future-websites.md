@@ -48,10 +48,11 @@ khả năng đáp ứng nhiều request đồng thời của Web Servers.
 + Chi phí bảo trì, giám sát vận hành, bảo mật website
 
 ### Dynamic API services
-
++ cập nhật sau
 
 ### References
  + [Here’s How Much Energy All US Data Centers Consume](http://www.datacenterknowledge.com/archives/2016/06/27/heres-how-much-energy-all-us-data-centers-consume/)
  + [OUR WORK
 America's Data Centers Consuming and Wasting Growing Amounts of Energy](https://www.nrdc.org/resources/americas-data-centers-consuming-and-wasting-growing-amounts-energy)
+ + đang bổ sung
 
