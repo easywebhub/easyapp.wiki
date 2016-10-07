@@ -1,4 +1,5 @@
-> Năng lượng sử dụng cho các datacenters đang là vấn đề nhứt nhối toàn cầu. Bên cạnh các giải pháp cải tiến công nghệ, CPU mạnh hơn, tiết kiệm điện hơn, thì tối ưu hàng tỉ website trên thế giới, cách chúng hoạt động, tiêu thụ năng lượng cải thiện đáng kể tình hình. Và EasyWeb tự hào là giải pháp đi đầu cho sứ mệnh này
+> Năng lượng sử dụng cho các datacenter đang là vấn đề nhứt nhối toàn cầu. Bên cạnh các giải pháp cải tiến công nghệ, CPU mạnh hơn, tiết kiệm điện hơn, thì với hàng tỉ website trên thế giới hiện nay, tối ưu cách chúng hoạt động, tiêu thụ năng lượng sẽ cải thiện đáng kể tình hình. Và EasyWeb tự hào là giải pháp đi đầu cho sứ mệnh này. (*)
+
 EasyWeb based on three important trends:
  
 + NoSQL: Content Model (replaced for database) 
@@ -48,4 +49,9 @@ khả năng đáp ứng nhiều request đồng thời của Web Servers.
 
 ### Dynamic API services
 
+
+### References
+ + [Here’s How Much Energy All US Data Centers Consume](http://www.datacenterknowledge.com/archives/2016/06/27/heres-how-much-energy-all-us-data-centers-consume/)
+ + [OUR WORK
+America's Data Centers Consuming and Wasting Growing Amounts of Energy](https://www.nrdc.org/resources/americas-data-centers-consuming-and-wasting-growing-amounts-energy)
 
