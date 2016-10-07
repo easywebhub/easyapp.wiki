@@ -16,10 +16,11 @@ EasyWeb based on three important trends:
 
 
 ### Content Model:
-![](https://github.com/easywebhub/easyapp/blob/semantic-ui/documents/dynamic-websites.png?raw=true)
 > Nội dung (Content) là phần quan trọng nhất trong website, nhưng hiện tại đang lưu trữ trong các hệ thống database. Đây là phần ảnh hưởng nhất tới phát triển và vận hành sau này. 
 
 > Content Model, giải pháp lưu trữ nội dung không sử dụng hệ thống database, được EasyWeb áp dụng mang lại những lợi ích rất to lớn:
+
+![](https://github.com/easywebhub/easyapp/blob/semantic-ui/documents/dynamic-websites.png?raw=true)
 ![](https://github.com/easywebhub/easyapp/blob/semantic-ui/documents/ew-static-generator.png?raw=true)
 
 #### Xây dựng nội dung riêng cho website: 
@@ -36,7 +37,9 @@ Thời gian cho mỗi request, tốc độ kết nối với hệ thống databa
 khả năng đáp ứng nhiều request đồng thời của Web Servers.
 
 > Sử dụng các file HTML, CSS, JS được tạo sẵn bởi Static Generator sẽ loại bỏ việc xử lý, kết nối dữ liệu mà Web Servers phải thực hiện cho từng request của người truy cập
+
 ![](https://github.com/easywebhub/easyapp/blob/semantic-ui/documents/ew-static-generator.png?raw=true)
+
 #### Lợi ích cho người xem
 + Tốc độ đáp ứng: Static Generator giúp cho websites đáp ứng người dùng nhanh nhất 
 + Khả năng đáp ứng: Tăng lượng người truy cập tại từng thời điểm
@@ -52,6 +55,8 @@ khả năng đáp ứng nhiều request đồng thời của Web Servers.
 > Ngoài việc cung cấp thông tin, website còn có nhiều tính năng tương tác với người xem, tùy theo mục đích hoạt động như trang blog, trang diễn đàn, trang bán hàng eCommerce, ... cũng như tùy biến theo yêu cầu cụ thể. Mỗi website có nhu cầu cần phát triển riêng, không một framework xây dựng website hiện tại như Wordpress, Drupal, Magento, Shopify, ... có thể đáp ứng.
 
 > EasyWeb áp dụng xu hướng micro services, chia nhỏ các yêu cầu để đáp ứng bởi từng services nhỏ, cho phép tích hợp các services sẵn có, hoặc các services riêng tùy theo từng websites. Với cách thức này, EasyWeb cho phép đáp ứng được như cầu hiện tại, cũng như khả năng mở rộng website trong tương lai
+
+![](https://github.com/easywebhub/easyapp/blob/semantic-ui/documents/ew-api-microservices.png?raw=true)
 
 #### Phát triển website mới
  + Rất nhiều services miễn phí hoặc chi phí thấp do EasyWeb (hoặc các đối tác khác) cung cấp
