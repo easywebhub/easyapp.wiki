@@ -40,3 +40,16 @@
 - shopping cart (charge by account/month)
 - advanced email marketing with custom template
 - website builder from template
+
+### How to use easyweb, easybuilder
+
+#### Easy builder
+- install git
+- Install easy builder
+- Run app
+> for advanced users, front end devs, owner, designer
+
+#### Webpage form for click and run users, contenters
+ - content editor
+ - order management
+ - 
