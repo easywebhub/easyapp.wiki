@@ -1,3 +1,13 @@
+## Objectives:
+ - [ ] EasyWeb Business Model
+ - [ ] Documents at easywebhub.com
+ - [ ] 100 EasyWeb accounts
+ - [ ] find investors  (22/10/2016)
+
+### EasyWeb Business Model
+ - EasyWeb account to manage users and websites
+ - Slides and documents
+
 ### List of EasyBuilder features
 
 #### Website Editors
