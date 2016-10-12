@@ -1,4 +1,6 @@
 ## Objectives:
+> Mục tiêu của giai đoạn này là triển khai EasyWeb vào thực tế, tìm kiếm người sử dụng cũng như giới thiệu cho các nhà đầu tư tiềm năng
+
  - [ ] EasyWeb Business Model
  - [ ] Documents at easywebhub.com
  - [ ] 100 EasyWeb accounts
