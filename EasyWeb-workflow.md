@@ -8,7 +8,7 @@
 
 3. Tạo Request để support
   - Request sẽ hỗ trợ trong 24h
-  - request sẽ thông báo 
+  - request sẽ cập nhật vào database
 4. Hỗ trợ request bởi support team
   - Tạo Gogs repository để chứa source code
   - thiết lập trong push-to-deploy servers
@@ -16,7 +16,9 @@
   - tạo sub-domain và trỏ về github
 5. Cập nhật các thông tin vào EasyWeb account
   - Cập nhật vào Website info 
- 
-6. Tự động hóa các quy trình trên
+  - thông báo cho end-users
+
+> Thực hiện thủ công các bước trên
+> Tự động hóa các quy trình trên để tối ưu nhân sự hỗ trợ
 
 
