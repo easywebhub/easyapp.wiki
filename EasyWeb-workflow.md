@@ -19,6 +19,7 @@
   - thông báo cho end-users
 
 > Thực hiện thủ công các bước trên
+
 > Tự động hóa các quy trình trên để tối ưu nhân sự hỗ trợ
 
 
