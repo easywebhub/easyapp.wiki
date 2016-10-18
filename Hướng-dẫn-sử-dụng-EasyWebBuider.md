@@ -6,20 +6,28 @@ Nên chạy với chế độ debug (DEBUB.cmd) để dễ dàng refresh (Ctrl +
  - Chỉ cần click vào ```Sign in for EasyWeb``` mà không cần account
     (điều chỉnh sẽ bổ sung sau)
  
-#### 2. Chọn 1 website
- - Tạo mới site, sau khi xong cần refresh app, chạy lại để thấy site mới tạo (sẽ FIX)
- - copy source vào thư mục ```/sites/``` refresh để hiển thị
+#### 2. Tạo mới website
+ - Chọn 1 website mẫu từ danh sách, đặt tên và khởi tạo
+ - Sau khi tạo xong, sẽ vào trang quản trị của website này
+ - Bấm Build để khởi động website trên máy cá nhân của bạn
+ - Chọn `Preview` (sau khi build hoàn tất) để xem website mẫu vừa được tạo trên máy cá nhân
+
 #### 3. Điều chỉnh nội dung
- - xem hình đính kèm
+ - Lựa chọn 1 file cần điều chỉnh nội dung (search để tìm kiếm nhanh). Mỗi file tương ứng với 1 trang của website
+ - Sử dụng Content Form để điều chỉnh, thay đổi nội dung của trang. Những thay đổi sẽ được cập nhật ngay trên website ở chế độ Preview
+ - Ngoài nội dung từng trang, các thiết lập chung cho website nằm trong tab `Meta`. Cập nhật và xem sự thay đổi
+ - Layout giao diện, xem hình đính kèm
  ![](https://raw.githubusercontent.com/easywebhub/easyapp/master/documents/ewa-editor.png)
 
-#### 4. public lên github
- 1. tạo 1 repo mới hoàn toàn trên github
- - init account trên easyApp
- - Chạy Install, wath bằng tay,
- - Chạy Sync để lưu code trên github
- - Chạy Deploy để public code lên github.io
 
-#### 5. do github.io/repo-name nên cần điều chỉnh trong global.json cho phù hợp
- ![](https://raw.githubusercontent.com/easywebhub/easyapp/master/documents/ewa-github-url.png)
+#### 4. public vào thực tế
+
+> Cần tạo `Request` để EasyWeb thiết lập hệ thống, cũng như hosting và sub-domain (miễn phí) dành cho website của bạn.
+Nếu bạn có domain riêng, thì có thể yêu cầu đổi domain sau đó.
+
+- Click vào "Request" button và điền các thông tin cơ bản
+- Sau khi "Request" được xử lý (trong vòng 24h), các button `Sync` và `Deploy` sẽ được hiện ra
+- Đồng bộ source website để chia sẻ giữa nhiều máy, hoặc nhiều account, chọn `Sync`
+- Để triển khai vào thực tế, hãy chọn `Deploy` 
+
   
