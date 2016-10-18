@@ -1,6 +1,6 @@
 ### Hướng dẫn cơ bản
-
-Nên chạy với chế độ debug (DEBUB.cmd) để dễ dàng refresh (Ctrl + R hoặc F5)
+> EasyBuilder là ứng dụng chạy trên máy tính để quản lý website của bạn.
+EasyBuilder cũng là công cụ để cập nhật, thay đổi nội dung như cách sử dụng các `CMS` khác
 
 #### 1. Login
  - Chỉ cần click vào ```Sign in for EasyWeb``` mà không cần account
