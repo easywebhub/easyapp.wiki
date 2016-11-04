@@ -5,8 +5,17 @@
     var now = new Date();
     var draft = {{#if draft}} true{{else}} false{{/if}};
     var is404 = false;
-    if (draft === true && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1')
+    
+    var demoUrl = document.createElement('a');
+    demoUrl.href = '{{global.demoUrl}}';
+
+    if (draft === true && 
+        location.hostname !== 'localhost' && 
+        location.hostname !== '127.0.0.1' && 
+        location.hostname !== demoUrl.hostname) 
+    {
         is404 = true;
+    }
 
     var publishDate = new Date('{{publishDate}}');
     var isValidDate = !isNaN(publishDate.getTime());
@@ -27,8 +36,16 @@
 {{#if draft}}
 <script>
     var is404 = false;
-    if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1')
+    var demoUrl = document.createElement('a');
+    demoUrl.href = '{{global.demoUrl}}';
+
+    if (draft === true && 
+        location.hostname !== 'localhost' && 
+        location.hostname !== '127.0.0.1' && 
+        location.hostname !== demoUrl.hostname) 
+    {
         is404 = true;
+    }
 
     if (is404) {
         var redirectPath = '{{global.notFoundPage}}';
