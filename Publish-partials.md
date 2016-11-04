@@ -20,3 +20,37 @@
 </script>
 
 ```
+
+> Cách trên sinh ra js script trong website, sẽ ảnh hưởng trực tiếp tới users. Chúng ta có thể tối ưu để không sinh ra script bằng HandleBarJS
+
+```html
+{{#if draft}}
+<script>
+    var is404 = false;
+    if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1')
+        is404 = true;
+
+    if (is404) {
+        var redirectPath = '{{global.notFoundPage}}';
+        window.location.replace(redirectPath !== '' ? redirectPath : '/404');
+    }
+</script>
+{{/if}}
+
+{{#if publishDate}}
+<script>
+    var now = new Date();
+    var is404 = false;
+    var publishDate = new Date('{{publishDate}}');
+    var isValidDate = !isNaN(publishDate.getTime());
+    if (isValidDate && publishDate >= now)
+        is404 = true;
+
+    if (is404) {
+        var redirectPath = '{{global.notFoundPage}}';
+        window.location.replace(redirectPath !== '' ? redirectPath : '/404');
+    }
+</script>
+{{/if}}
+
+```
