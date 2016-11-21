@@ -31,6 +31,7 @@
 - other fields
 
 ### Config Editor
+> fields showed on Form Editor based on the Config json file. 
 - show properties on List Fields
   - displayName
   - name
