@@ -27,6 +27,13 @@ Access using {{#with}} syntax
    {{children.[0]}}  // or {{children.0}}
 {{/with}}
 ```
+
+Access allItems of Category
+```
+{{#with AllCategory.files}}
+
+{{/with}}
+```
 ### A child category node is have structure as same as above
 # Pagination
 to access data of current category use **pagination** variable
